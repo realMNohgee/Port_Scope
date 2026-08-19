@@ -1,4 +1,5 @@
 # Port_Scope 🔍
+![CI](https://github.com/realMNohgee/Port_Scope/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Local port usage dashboard. See who's listening, find conflicts, suggest free ports. Zero dependencies, pure Python stdlib.**
 
