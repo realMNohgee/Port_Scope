@@ -9,6 +9,6 @@ jobs:
         with:
           python-version: '3.9'
       - name: Compile check
-        run: python3 -m py_compile Port_Scope.py
+        run: python3 -m py_compile port_scope.py
       - name: Smoke test (--help)
-        run: python3 Port_Scope.py --help
+        run: python3 port_scope.py --help
